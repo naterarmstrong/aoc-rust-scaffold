@@ -1,0 +1,5 @@
+/target
+
+# Advent of Code asks that personal puzzle inputs not be committed publicly.
+/inputs/*.txt
+/inputs/examples/*.txt
